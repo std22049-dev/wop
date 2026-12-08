@@ -1,0 +1,50 @@
+css
+body {
+    font-family: "Mali", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    background-color: rgb(255, 243, 214);
+    color: rgb(107, 67, 38);
+}
+
+.name {
+    font-size: large;
+    font-weight: 300;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+#name {
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(255, 239, 190);
+}
+
+.box-1 {
+    border: solid rgb(255, 255, 255) 5px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(196, 135, 55);
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.box-2 {
+    background: radial-gradient(circle, rgb(255, 210, 112), rgb(156, 95, 38));
+    color: rgb(255, 255, 255);
+    padding: 8px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+img {
+    border-radius: 35px;
+    border: solid rgb(156, 95, 38) 4px;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 35px;
+    border: solid rgb(156, 95, 38) 4px;
+}
